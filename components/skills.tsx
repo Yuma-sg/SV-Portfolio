@@ -50,10 +50,11 @@ const skillCategories = [
     icon: Wrench,
     skills: [
       "Adobe Creative Suite (Illustrator, Photoshop, InDesign)",
-      "Figma & FigJam",
+      "Figma",
       "After Effects (motion basics)",
       "Sketch",
-      "Canva, Miro, Notion",
+      "Canva, Notion",
+      "Front End (HTML, CSS, React, Next",
     ],
   },
 ]
