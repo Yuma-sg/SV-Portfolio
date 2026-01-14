@@ -85,7 +85,7 @@ export function Contact() {
                   </svg>
                 </a>
                 <a
-                  href="https://behance.net"
+                  href="https://www.behance.net/sanvilla"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-primary transition-colors"
