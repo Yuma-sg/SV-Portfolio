@@ -12,10 +12,9 @@ export function Hero() {
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-foreground tracking-tight text-balance">
                 Santiago Villaseñor
               </h1>
-              <p className="text-xl md:text-2xl text-primary font-medium">Senior Graphic & Marketing Visual Designer</p>
+              <p className="text-xl md:text-2xl text-primary font-medium">Senior Graphic Designer focused on marketing and digital content</p>
               <p className="text-muted-foreground text-lg leading-relaxed max-w-md">
-                I create campaign-driven, brand-aligned visual experiences that elevate marketing impact and business
-                outcomes.
+                I design and execute visual assets for marketing teams — from campaigns and product launches to web, email, and social content.
               </p>
             </div>
 
@@ -78,9 +77,11 @@ export function Hero() {
           {/* Right Column - Intro Text */}
           <div className="space-y-6">
             <p className="text-muted-foreground text-lg leading-relaxed">
-              I&apos;m a designer passionate about crafting pixel-perfect marketing visuals that blend creative
-              storytelling with strategic business goals. My work lies at the intersection of brand communication and
-              campaign execution.
+              I'm a designer who enjoys turning marketing goals into clear, effective visual content.
+
+              I’ve worked with marketing teams and product stakeholders to create assets for digital campaigns, product launches, and brand communication — always balancing creativity with clarity and consistency.
+
+              My focus is on practical design: visuals that are easy to use, easy to scale, and aligned with real marketing needs.
             </p>
             <p className="text-muted-foreground text-lg leading-relaxed">
               Currently focused on creating visual content that supports{" "}
