@@ -57,6 +57,20 @@ const skillCategories = [
       "Front End (HTML, CSS, React, Next",
     ],
   },
+  {
+    title: "AI",
+    icon: Brain,
+    skills: [
+      "Cursor",
+      "VO-Vercel",
+      "Black Box",
+      "Chat GPT 4, 5",
+      "Linear",
+      "Notion",
+      "ClickUp",
+      "Motion",
+    ],
+  },
 ]
 
 export function Skills() {
