@@ -5,7 +5,7 @@ const projects = [
     id: 1,
     title: "Quamum Product Launch Campaign",
     type: "Full Marketing Campaign",
-    image: "/tech-product-launch-marketing-campaign-with-multip.jpg",
+    image: "/quamum-product-launch-campaign.jpg",
     overview:
       "Quantum Connectivity, a B2B technology company, required a cohesive visual campaign to support the launch of new connectivity solutions. The challenge was to translate complex technology concepts into clear, engaging, and brand-consistent visual assets for multiple marketing channels.",
     channelsNote:
@@ -23,7 +23,7 @@ const projects = [
     id: 2,
     title: "Industrias Goncal – Corporate Website Redesign",
     type: "Website / UX-UI Redesign",
-    image: "/professional-email-marketing-template-design-cyber.jpg",
+    image: "/industrias-goncal-website.jpg",
     overview:
       "Industrias Goncal required a functional and professional corporate website to establish a clear digital presence. The previous site lacked structure, visual hierarchy, and usability, making it difficult for users to understand the company’s services or navigate the content effectively.",
       channelsNote:
