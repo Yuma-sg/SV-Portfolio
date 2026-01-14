@@ -1,4 +1,4 @@
-import { Palette, Megaphone, Monitor, Layers, Wrench } from "lucide-react"
+import { Palette, Megaphone, Monitor, Layers, Wrench, Brain } from "lucide-react"
 
 const skillCategories = [
   {
@@ -60,16 +60,7 @@ const skillCategories = [
   {
     title: "AI",
     icon: Brain,
-    skills: [
-      "Cursor",
-      "VO-Vercel",
-      "Black Box",
-      "Chat GPT 4, 5",
-      "Linear",
-      "Notion",
-      "ClickUp",
-      "Motion",
-    ],
+    skills: ["Cursor", "VO-Vercel", "Black Box", "Chat GPT 4, 5", "Linear", "Notion", "ClickUp", "Motion"],
   },
 ]
 
