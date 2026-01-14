@@ -11,26 +11,18 @@ export function About() {
           {/* Content */}
           <div className="lg:col-span-2 space-y-8">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight text-balance">
-              Creating visual stories that connect brands with their audiences and drive business results.
+              I design visual systems and marketing assets that don’t just look good — they perform.
             </h2>
 
             <div className="space-y-6 text-muted-foreground text-lg leading-relaxed">
               <p>
-                With over 4 years of experience in graphic design and marketing visual content, I specialize in
-                transforming complex business objectives into compelling visual narratives. My work spans the full
-                spectrum of marketing collateral—from social media campaigns and email designs to web assets and
-                comprehensive brand systems.
+                With over 4+ years of experience in graphic design and digital marketing, I specialize in creating high-impact visual communication that supports brand positioning, product launches, and performance-driven campaigns. I’ve worked across web, social media, email marketing, and large-scale brand systems, translating complex business goals into clear, effective visual solutions.
               </p>
               <p>
-                I thrive in collaborative environments where I partner closely with marketing managers, product teams,
-                and brand leads to ensure every visual asset aligns with strategic goals. Whether it&apos;s a product
-                launch campaign, a promotional initiative, or ongoing brand communication, I bring both creative
-                excellence and business acumen to every project.
+                I collaborate closely with marketing managers, product teams, and stakeholders, ensuring every design decision aligns with strategy, timelines, and measurable outcomes. My role often goes beyond execution / contributing to creative direction, consistency across channels, and scalable design systems.
               </p>
               <p>
-                My approach combines strong foundational design principles with a deep understanding of digital
-                marketing ecosystems. I design with intention—ensuring that every element serves both aesthetic and
-                functional purposes, optimized for engagement across web, email, and social platforms.
+                My approach blends strong design fundamentals with a deep understanding of digital marketing ecosystems. I design with intention, focusing on clarity, usability, and engagement across web, email, and social platforms, always balancing creative excellence with business impact.
               </p>
             </div>
 
