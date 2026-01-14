@@ -12,9 +12,9 @@ export function Hero() {
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-foreground tracking-tight text-balance">
                 Santiago Villaseñor
               </h1>
-              <p className="text-xl md:text-2xl text-primary font-medium">Senior Graphic Designer focused on marketing and digital content</p>
+              <p className="text-xl md:text-2xl text-primary font-medium">Senior Graphic Designer focused on marketing and product communication</p>
               <p className="text-muted-foreground text-lg leading-relaxed max-w-md">
-                I design and execute visual assets for marketing teams — from campaigns and product launches to web, email, and social content.
+                I design and execute visual assets that help marketing teams communicate complex technology clearly — across web, email, social, and campaigns.
               </p>
             </div>
 
@@ -77,11 +77,11 @@ export function Hero() {
           {/* Right Column - Intro Text */}
           <div className="space-y-6">
             <p className="text-muted-foreground text-lg leading-relaxed">
-              I'm a designer who enjoys turning marketing goals into clear, effective visual content.
+              I work closely with marketing and product teams to translate technical products and business objectives into clear, consistent visual communication.
 
-              I’ve worked with marketing teams and product stakeholders to create assets for digital campaigns, product launches, and brand communication — always balancing creativity with clarity and consistency.
+              My experience includes supporting product launches, digital campaigns, and ongoing brand communication for technology-driven companies, always prioritizing clarity, usability, and brand consistency.
 
-              My focus is on practical design: visuals that are easy to use, easy to scale, and aligned with real marketing needs.
+              I focus on practical design systems and marketing assets that are easy to scale, easy to maintain, and aligned with real business and marketing needs.
             </p>
             <p className="text-muted-foreground text-lg leading-relaxed">
               Currently focused on creating visual content that supports{" "}

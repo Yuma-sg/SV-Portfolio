@@ -24,6 +24,9 @@ export function About() {
               <p>
                 My approach blends strong design fundamentals with a deep understanding of digital marketing ecosystems. I design with intention, focusing on clarity, usability, and engagement across web, email, and social platforms, always balancing creative excellence with business impact.
               </p>
+              <p>
+                I’m comfortable designing with implementation in mind, collaborating closely with developers, and creating web-ready design systems that translate smoothly from design to production.
+              </p>
             </div>
 
             {/* Experience Highlights */}
