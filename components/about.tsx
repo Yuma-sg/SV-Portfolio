@@ -1,51 +1,73 @@
+import { Reveal } from "./reveal"
+
+const blocks = [
+  {
+    label: "Quién soy",
+    color: "text-violet",
+    title: "Diseño sistemas visuales y piezas de marketing que no solo se ven bien — funcionan.",
+    body: "Con más de 4 años de experiencia en diseño gráfico y marketing digital, me especializo en crear comunicación visual de alto impacto que respalda el posicionamiento de marca, el lanzamiento de productos y campañas orientadas a resultados. He trabajado en web, redes sociales, email marketing y sistemas de marca a gran escala, traduciendo objetivos de negocio complejos en soluciones visuales claras y efectivas.",
+  },
+  {
+    label: "Enfoque",
+    color: "text-magenta",
+    title: "Colaboro de cerca con equipos de marketing, producto y stakeholders.",
+    body: "Cada decisión de diseño está alineada con la estrategia, los tiempos y los resultados medibles del negocio. Mi rol suele ir más allá de la ejecución: aporto dirección creativa, consistencia entre canales y sistemas de diseño escalables. Me siento cómodo diseñando pensando en la implementación, colaborando con desarrolladores y creando sistemas listos para producción.",
+  },
+  {
+    label: "Filosofía",
+    color: "text-lime",
+    title: "Fundamentos de diseño sólidos + entendimiento del ecosistema de marketing digital.",
+    body: "Diseño con intención, enfocándome en claridad, usabilidad y engagement en web, email y redes sociales, siempre balanceando excelencia creativa con impacto de negocio. He tenido la oportunidad de diseñar en distintos contextos — desde startups de ritmo acelerado hasta empresas de tecnología a gran escala.",
+  },
+]
+
+const stats = [
+  { value: "4+", label: "Años de experiencia" },
+  { value: "20+", label: "Proyectos entregados" },
+  { value: "10+", label: "Marcas apoyadas" },
+]
+
 export function About() {
   return (
     <section id="about" className="py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="grid lg:grid-cols-3 gap-12 lg:gap-16">
-          {/* Section Label */}
-          <div>
-            <span className="text-sm uppercase tracking-widest text-primary font-medium">About Me</span>
-          </div>
-
-          {/* Content */}
-          <div className="lg:col-span-2 space-y-8">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight text-balance">
-              I design visual systems and marketing assets that don’t just look good — they perform.
-            </h2>
-
-            <div className="space-y-6 text-muted-foreground text-lg leading-relaxed">
-              <p>
-                With over 4+ years of experience in graphic design and digital marketing, I specialize in creating high-impact visual communication that supports brand positioning, product launches, and performance-driven campaigns. I’ve worked across web, social media, email marketing, and large-scale brand systems, translating complex business goals into clear, effective visual solutions.
-              </p>
-              <p>
-                I collaborate closely with marketing managers, product teams, and stakeholders, ensuring every design decision aligns with strategy, timelines, and measurable outcomes. My role often goes beyond execution / contributing to creative direction, consistency across channels, and scalable design systems.
-              </p>
-              <p>
-                My approach blends strong design fundamentals with a deep understanding of digital marketing ecosystems. I design with intention, focusing on clarity, usability, and engagement across web, email, and social platforms, always balancing creative excellence with business impact.
-              </p>
-              <p>
-                I’m comfortable designing with implementation in mind, collaborating closely with developers, and creating web-ready design systems that translate smoothly from design to production.
-              </p>
-            </div>
-
-            {/* Experience Highlights */}
-            <div className="grid sm:grid-cols-3 gap-8 pt-8 border-t border-border">
-              <div>
-                <p className="text-4xl font-bold text-primary">4+</p>
-                <p className="text-muted-foreground mt-1">Years of Experience</p>
+        <div className="space-y-20 lg:space-y-28">
+          {blocks.map((block, i) => (
+            <Reveal key={block.label} delay={i * 80}>
+              <div className="grid lg:grid-cols-3 gap-8 lg:gap-16">
+                <div>
+                  <span className={`text-sm uppercase tracking-widest font-medium ${block.color}`}>
+                    {block.label}
+                  </span>
+                </div>
+                <div className="lg:col-span-2 space-y-6">
+                  <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight text-balance">
+                    {block.title}
+                  </h2>
+                  <p className="text-muted-foreground text-lg leading-relaxed">{block.body}</p>
+                </div>
               </div>
-              <div>
-                <p className="text-4xl font-bold text-primary">20+</p>
-                <p className="text-muted-foreground mt-1">Projects Delivered</p>
-              </div>
-              <div>
-                <p className="text-4xl font-bold text-primary">10+</p>
-                <p className="text-muted-foreground mt-1">Brands Supported</p>
-              </div>
-            </div>
-          </div>
+            </Reveal>
+          ))}
         </div>
+
+        {/* Experience Highlights */}
+        <Reveal delay={100} className="mt-20 lg:mt-28">
+          <div className="grid sm:grid-cols-3 gap-8 pt-8 border-t border-border">
+            {stats.map((stat, i) => (
+              <div key={stat.label}>
+                <p
+                  className={`text-4xl font-bold ${
+                    i === 0 ? "text-violet" : i === 1 ? "text-magenta" : "text-lime"
+                  }`}
+                >
+                  {stat.value}
+                </p>
+                <p className="text-muted-foreground mt-1">{stat.label}</p>
+              </div>
+            ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   )

@@ -5,10 +5,10 @@ import Link from "next/link"
 import { Menu, X } from "lucide-react"
 
 const navItems = [
-  { label: "About", href: "#about" },
-  { label: "Projects", href: "#projects" },
-  { label: "Skills", href: "#skills" },
-  { label: "Contact", href: "#contact" },
+  { label: "Sobre mí", href: "#about" },
+  { label: "Proyectos", href: "#projects" },
+  { label: "Habilidades", href: "#skills" },
+  { label: "Contacto", href: "#contact" },
 ]
 
 export function Header() {
@@ -31,17 +31,20 @@ export function Header() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <nav className="flex items-center justify-between h-16 lg:h-20">
-          <Link href="/" className="text-foreground font-semibold text-lg tracking-tight">
+          <Link href="/" className="group flex items-center gap-2 text-foreground font-semibold text-lg tracking-tight">
+            <span className="w-2 h-2 rounded-full bg-violet transition-colors group-hover:bg-magenta" />
             Santiago Villaseñor
           </Link>
 
           {/* Desktop Nav */}
           <ul className="hidden md:flex items-center gap-8">
-            {navItems.map((item) => (
+            {navItems.map((item, i) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium tracking-wide uppercase"
+                  className={`text-muted-foreground transition-colors text-sm font-medium tracking-wide uppercase ${
+                    i === 0 ? "hover:text-violet" : i === 1 ? "hover:text-magenta" : i === 2 ? "hover:text-lime" : "hover:text-violet"
+                  }`}
                 >
                   {item.label}
                 </Link>
@@ -53,7 +56,7 @@ export function Header() {
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             className="md:hidden text-foreground p-2"
-            aria-label="Toggle menu"
+            aria-label="Abrir menú"
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -68,7 +71,7 @@ export function Header() {
                   <Link
                     href={item.href}
                     onClick={() => setIsMobileMenuOpen(false)}
-                    className="text-muted-foreground hover:text-primary transition-colors text-sm font-medium tracking-wide uppercase block py-2"
+                    className="text-muted-foreground hover:text-violet transition-colors text-sm font-medium tracking-wide uppercase block py-2"
                   >
                     {item.label}
                   </Link>
