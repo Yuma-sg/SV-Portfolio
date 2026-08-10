@@ -6,18 +6,18 @@ const projects = [
     id: 1,
     title: "Laboratorios Marvet — Empaque para Línea Veterinaria",
     type: "Diseño de Empaque / Identidad de Producto",
-    image: "/placeholder.jpg",
+    image: "/marvet-canchito-mio.png",
     overview:
-      "Laboratorios Marvet, farmacéutica veterinaria, necesitaba renovar el empaque de varias de sus líneas de producto, dirigidas a distintos segmentos — porcinos, caballos de carreras, ganado lechero, entre otros — cada uno con necesidades de comunicación visual propias, manteniendo cohesión de marca en todo el catálogo.",
-    channelsNote: "Empaques diseñados para frascos individuales y cajas contenedoras de múltiples frascos.",
+      "Laboratorios Marvet, farmacéutica veterinaria, necesitaba renovar el empaque de varias de sus líneas de producto, dirigidas a distintos segmentos — porcinos, caballos de carreras, ganado lechero, pequeñas especies (perros y gatos), entre otros — cada uno con necesidades de comunicación visual propias, manteniendo cohesión de marca en todo el catálogo. También incluyó el diseño de Canchito Mio, su línea de snacks de consumo para mascotas.",
+    channelsNote: "Empaques diseñados para frascos individuales y cajas contenedoras de múltiples frascos, además de material de comunicación al consumidor final para Canchito Mio.",
     objective:
       "Diseñar un sistema de empaque escalable que diferenciara claramente cada línea/segmento veterinario, facilitando la identificación rápida en punto de venta, sin perder consistencia de marca entre productos.",
-    role: "Diseñador gráfico responsable del diseño de empaque de extremo a extremo: desarrollo conceptual, sistema de color e iconografía por segmento, y producción de arte final para impresión de frascos y cajas.",
+    role: "Diseñador gráfico responsable del diseño de empaque de extremo a extremo: desarrollo conceptual, sistema de color e iconografía por segmento, elaboración de suajes a medida y producción de arte final para impresión de frascos y cajas.",
     solution:
-      "Desarrollé un sistema de empaque modular con codificación visual por segmento — color, iconografía y jerarquía tipográfica específicos para cada tipo de animal/línea — aplicado de forma consistente tanto en frascos individuales como en cajas para múltiples unidades.",
+      "Desarrollé un sistema de empaque modular con codificación visual por producto — color, iconografía y jerarquía tipográfica específicos para cada línea (por ejemplo Fiprenil, Febendazol Oral y Meloxican Oral dentro de la línea de pequeñas especies) — aplicado de forma consistente sobre un mismo suaje de caja estándar de 50 ml, además del diseño de empaque y comunicación para Canchito Mio, su línea de snacks liofilizados para mascotas.",
     result:
-      "El nuevo sistema permitió lanzar y diferenciar varias líneas de producto de forma simultánea, mejorando la identificación en anaquel y manteniendo consistencia de marca en todo el catálogo veterinario.",
-    tags: ["Diseño de Empaque", "Farmacéutica Veterinaria", "Sistema Multi-línea", "Arte Final"],
+      "El nuevo sistema permitió lanzar y diferenciar varias líneas de producto de forma simultánea, mejorando la identificación en anaquel, agilizando la producción de arte final por el uso de un suaje estandarizado, y manteniendo consistencia de marca en todo el catálogo veterinario y de consumo.",
+    tags: ["Diseño de Empaque", "Farmacéutica Veterinaria", "Sistema Multi-línea", "Suajes / Arte Final"],
   },
   {
     id: 2,
