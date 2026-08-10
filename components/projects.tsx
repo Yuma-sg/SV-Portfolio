@@ -1,119 +1,114 @@
 import { ProjectCard } from "./project-card"
+import { Reveal } from "./reveal"
 
 const projects = [
   {
     id: 1,
-    title: "Quamum Product Launch Campaign",
-    type: "Full Marketing Campaign",
+    title: "Quamum — Campaña de Lanzamiento de Producto",
+    type: "Campaña de Marketing Integral",
     image: "/quamum-product-launch-campaign.jpg",
     overview:
-      "Quantum Connectivity, a B2B technology company, required a cohesive visual campaign to support the launch of new connectivity solutions. The challenge was to translate complex technology concepts into clear, engaging, and brand-consistent visual assets for multiple marketing channels.",
-    channelsNote:
-      "Assets designed for web, email, social media and event environments.",
+      "Quantum Connectivity, una empresa de tecnología B2B, necesitaba una campaña visual cohesiva para respaldar el lanzamiento de nuevas soluciones de conectividad. El reto era traducir conceptos tecnológicos complejos en piezas visuales claras, atractivas y consistentes con la marca para múltiples canales de marketing.",
+    channelsNote: "Piezas diseñadas para web, email, redes sociales y entornos de eventos.",
     objective:
-      "Design a unified visual system for the product launch that strengthened brand recognition, supported demand generation efforts, and ensured consistent communication across digital and marketing touchpoints.",
-    role: "Lead Graphic Designer responsible for visual direction and execution. Collaborated closely with marketing stakeholders and product teams to align creative assets with launch objectives and brand guidelines.",
+      "Diseñar un sistema visual unificado para el lanzamiento del producto que fortaleciera el reconocimiento de marca, apoyara la generación de demanda y asegurara una comunicación consistente en todos los puntos de contacto digitales y de marketing.",
+    role: "Diseñador gráfico líder, responsable de la dirección visual y la ejecución. Colaboré de cerca con stakeholders de marketing y equipos de producto para alinear las piezas creativas con los objetivos del lanzamiento y los lineamientos de marca.",
     solution:
-      "Developed a scalable visual system built around a refined color palette, structured layouts, and modular components inspired by data flow and connectivity. Designed a wide range of marketing assets including website banners, social media visuals, email templates, presentation materials, and event collateral, ensuring consistency across all platforms.",
+      "Desarrollé un sistema visual escalable construido a partir de una paleta de color refinada, layouts estructurados y componentes modulares inspirados en el flujo de datos y la conectividad. Diseñé una amplia variedad de piezas de marketing, incluyendo banners para web, visuales para redes sociales, plantillas de email, materiales de presentación y piezas para eventos, asegurando consistencia en todas las plataformas.",
     result:
-      "The campaign successfully supported product launch initiatives by improving visual clarity, strengthening brand consistency, and enabling efficient asset reuse across multiple marketing channels and subsequent product releases.",
-    tags: ["Brand Campaign", "Multi-Platform", "B2B Tech", "Design System"],
+      "La campaña respaldó exitosamente las iniciativas de lanzamiento, mejorando la claridad visual, fortaleciendo la consistencia de marca y permitiendo la reutilización eficiente de piezas en múltiples canales de marketing y futuros lanzamientos de producto.",
+    tags: ["Campaña de Marca", "Multiplataforma", "B2B Tech", "Sistema de Diseño"],
   },
   {
     id: 2,
-    title: "Industrias Goncal – Corporate Website Redesign",
-    type: "Website / UX-UI Redesign",
+    title: "Industrias Goncal — Rediseño de Sitio Web Corporativo",
+    type: "Sitio Web / Rediseño UX-UI",
     image: "/industrias-goncal-website.jpg",
     overview:
-      "Industrias Goncal required a functional and professional corporate website to establish a clear digital presence. The previous site lacked structure, visual hierarchy, and usability, making it difficult for users to understand the company’s services or navigate the content effectively.",
-      channelsNote:
-      "Website designed for desktop and mobile environments.",
+      "Industrias Goncal necesitaba un sitio web corporativo funcional y profesional para establecer una presencia digital clara. El sitio anterior carecía de estructura, jerarquía visual y usabilidad, lo que dificultaba que los usuarios entendieran los servicios de la empresa o navegaran el contenido de forma efectiva.",
+    channelsNote: "Sitio web diseñado para entornos de escritorio y móvil.",
     objective:
-      "Create a clean, informative, and user-friendly corporate website that clearly communicated the company’s services, improved usability, and provided a solid foundation for future digital growth.",
-    role: "UX/UI Designer and Front-End Designer responsible for restructuring the site architecture, improving visual hierarchy, and implementing a modern, responsive layout focused on clarity and usability.",
+      "Crear un sitio web corporativo limpio, informativo y fácil de usar que comunicara claramente los servicios de la empresa, mejorara la usabilidad y sentara una base sólida para el crecimiento digital futuro.",
+    role: "Diseñador UX/UI y Front-End, responsable de reestructurar la arquitectura del sitio, mejorar la jerarquía visual e implementar un layout moderno y responsivo enfocado en claridad y usabilidad.",
     solution:
-      "Redesigned the website from the ground up with a structured layout, improved navigation flow, and clear content sections. Applied UX principles to enhance readability and user orientation, while delivering a modern visual design aligned with an industrial and professional brand identity. Implemented a responsive design to ensure accessibility across devices.",
+      "Rediseñé el sitio desde cero con una estructura clara, un flujo de navegación mejorado y secciones de contenido bien definidas. Apliqué principios de UX para mejorar la legibilidad y la orientación del usuario, entregando además un diseño visual moderno alineado con una identidad de marca industrial y profesional. Implementé un diseño responsivo para asegurar accesibilidad en todos los dispositivos.",
     result:
-      "The new website delivered a significantly improved user experience, clearer service communication, and a professional digital presence, providing the client with a reliable informational platform and a scalable base for future digital initiatives.",
-    tags: ["Website Redesign", "UX/UI", "Corporate Website", "Responsive Design"],
+      "El nuevo sitio ofreció una experiencia de usuario significativamente mejorada, una comunicación de servicios más clara y una presencia digital profesional, dándole al cliente una plataforma informativa confiable y una base escalable para futuras iniciativas digitales.",
+    tags: ["Rediseño Web", "UX/UI", "Sitio Corporativo", "Diseño Responsivo"],
   },
   {
     id: 3,
-    title: "VVM Foodservice – E-commerce Website",
-    type: "Website / Lead Generation",
+    title: "VVM Foodservice — Sitio Web",
+    type: "Sitio Web / Generación de Leads",
     image: "/vvm-foodservice-ecommerce.jpg",
     overview:
-      "VVM Foodservice Consultores required a professional digital presence to offer consulting services for restaurants and food businesses. Prior to this project, the company had no website or structured digital channel to attract or manage potential clients.",
-    channelsNote:
-      "Website designed to support lead generation and client inquiries across desktop and mobile devices.",
+      "VVM Foodservice Consultores necesitaba una presencia digital profesional para ofrecer servicios de consultoría a restaurantes y negocios de alimentos. Antes de este proyecto, la empresa no contaba con un sitio web ni un canal digital estructurado para atraer o gestionar clientes potenciales.",
+    channelsNote: "Sitio web diseñado para impulsar la generación de leads y consultas de clientes en escritorio y móvil.",
     objective:
-      "Design and implement a clear, conversion-focused website that communicated consulting services, built credibility, and encouraged potential clients to schedule appointments or request information.",
-    role:
-      "UX/UI Designer and Front-End Designer responsible for defining the site structure, designing the user experience, and implementing a responsive layout focused on clarity, trust, and conversion.",
+      "Diseñar e implementar un sitio web claro y orientado a la conversión que comunicara los servicios de consultoría, generara credibilidad y motivara a los clientes potenciales a agendar citas o solicitar información.",
+    role: "Diseñador UX/UI y Front-End, responsable de definir la estructura del sitio, diseñar la experiencia de usuario e implementar un layout responsivo enfocado en claridad, confianza y conversión.",
     solution:
-      "Created a structured, service-oriented website with clear messaging, defined calls to action, and simplified navigation. The design emphasizes service clarity, credibility, and ease of contact, guiding users toward booking consultations or initiating inquiries.",
+      "Creé un sitio web estructurado y orientado al servicio, con mensajes claros, llamados a la acción definidos y navegación simplificada. El diseño enfatiza claridad en los servicios, credibilidad y facilidad de contacto, guiando a los usuarios a agendar consultas o iniciar conversaciones.",
     result:
-      "The website established the client’s first digital touchpoint, enabling a consistent flow of inquiries and providing a scalable platform to support future marketing efforts and service growth.",
-    tags: ["Lead Generation", "Service Website", "UX/UI", "Responsive Design"],
-},
+      "El sitio estableció el primer punto de contacto digital del cliente, generando un flujo constante de consultas y ofreciendo una plataforma escalable para futuros esfuerzos de marketing y crecimiento de servicios.",
+    tags: ["Generación de Leads", "Sitio de Servicios", "UX/UI", "Diseño Responsivo"],
+  },
   {
     id: 4,
-    title: "Full Office – Social Media Marketing Assets",
-    type: "Social Media Marketing",
+    title: "Full Office — Piezas para Redes Sociales",
+    type: "Marketing en Redes Sociales",
     image: "/fulloffice-social-media-assets.jpg",
     overview:
-      "Full Office required consistent and engaging social media visuals to support marketing campaigns, promotions, and brand communication across multiple digital platforms.",
-    channelsNote:
-      "Visual assets designed for organic and paid social media channels.",
+      "Full Office necesitaba piezas de redes sociales consistentes y atractivas para apoyar campañas de marketing, promociones y comunicación de marca en múltiples plataformas digitales.",
+    channelsNote: "Piezas visuales diseñadas para canales de redes sociales orgánicos y de pago.",
     objective:
-      "Design adaptable social media assets that reinforced brand identity, supported promotional messaging, and maintained visual consistency across different brands and campaigns.",
-    role:
-      "Graphic Designer responsible for creating social media visuals aligned with brand guidelines and marketing objectives, adapting designs for multiple formats and platforms.",
+      "Diseñar piezas adaptables para redes sociales que reforzaran la identidad de marca, apoyaran los mensajes promocionales y mantuvieran consistencia visual entre distintas marcas y campañas.",
+    role: "Diseñador gráfico responsable de crear visuales para redes sociales alineados con los lineamientos de marca y los objetivos de marketing, adaptando los diseños a múltiples formatos y plataformas.",
     solution:
-      "Developed flexible visual templates and campaign-specific assets optimized for different social media formats. Focused on clear messaging, strong visual hierarchy, and consistency to support ongoing marketing initiatives.",
+      "Desarrollé plantillas visuales flexibles y piezas específicas por campaña, optimizadas para distintos formatos de redes sociales. Enfoqué el trabajo en mensajes claros, jerarquía visual fuerte y consistencia para apoyar iniciativas de marketing continuas.",
     result:
-      "The social media assets supported multiple marketing campaigns and contributed to consistent brand presence across digital channels.",
-    tags: ["Social Media", "Marketing Assets", "Multi-Brand", "Visual Consistency"],
+      "Las piezas de redes sociales apoyaron múltiples campañas de marketing y contribuyeron a una presencia de marca consistente en los canales digitales.",
+    tags: ["Redes Sociales", "Piezas de Marketing", "Multi-marca", "Consistencia Visual"],
   },
   {
     id: 5,
-    title: "Full Office – Email Marketing Design",
+    title: "Full Office — Diseño de Email Marketing",
     type: "Email Marketing",
     image: "/fulloffice-email-marketing.jpg",
     overview:
-      "Full Office required clear and visually engaging email designs to support promotional campaigns, product announcements, and customer communication.",
-    channelsNote:
-      "Email designs optimized for desktop and mobile viewing.",
+      "Full Office necesitaba diseños de email claros y visualmente atractivos para apoyar campañas promocionales, anuncios de producto y comunicación con clientes.",
+    channelsNote: "Diseños de email optimizados para visualización en escritorio y móvil.",
     objective:
-      "Create email layouts that improved content readability, reinforced brand identity, and encouraged user interaction through clear calls to action.",
-    role:
-      "Graphic Designer responsible for designing email layouts aligned with marketing objectives and brand guidelines, ensuring responsiveness and visual clarity.",
+      "Crear layouts de email que mejoraran la legibilidad del contenido, reforzaran la identidad de marca y fomentaran la interacción del usuario mediante llamados a la acción claros.",
+    role: "Diseñador gráfico responsable de diseñar layouts de email alineados con los objetivos de marketing y los lineamientos de marca, asegurando capacidad de respuesta y claridad visual.",
     solution:
-      "Designed modular email templates with structured content blocks, clear hierarchy, and strong CTAs. The layouts were optimized for responsive behavior and reused across multiple campaigns.",
+      "Diseñé plantillas de email modulares con bloques de contenido estructurados, jerarquía clara y CTAs fuertes. Los layouts fueron optimizados para comportamiento responsivo y reutilizados en múltiples campañas.",
     result:
-      "The email designs provided a consistent and scalable visual framework that supported ongoing marketing communication and campaign execution.",
-    tags: ["Email Marketing", "Responsive Design", "Marketing Campaigns", "Visual Hierarchy"],
+      "Los diseños de email ofrecieron un marco visual consistente y escalable que apoyó la comunicación de marketing continua y la ejecución de campañas.",
+    tags: ["Email Marketing", "Diseño Responsivo", "Campañas de Marketing", "Jerarquía Visual"],
   },
 ]
 
 export function Projects() {
   return (
-    <section id="projects" className="py-24 lg:py-32 bg-card">
+    <section id="projects" className="py-24 lg:py-32 bg-card/40">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Section Header */}
-        <div className="grid lg:grid-cols-3 gap-8 lg:gap-16 mb-16">
-          <div>
-            <span className="text-sm uppercase tracking-widest text-primary font-medium">Selected Work</span>
+        <Reveal>
+          <div className="grid lg:grid-cols-3 gap-8 lg:gap-16 mb-16">
+            <div>
+              <span className="text-sm uppercase tracking-widest text-magenta font-medium">Trabajo Seleccionado</span>
+            </div>
+            <div className="lg:col-span-2">
+              <h2 className="font-display uppercase text-4xl md:text-6xl text-foreground leading-[0.95] text-balance">
+                Proyectos que combinan estrategia y diseño con impacto real
+              </h2>
+            </div>
           </div>
-          <div className="lg:col-span-2">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight text-balance">
-              Projects that demonstrate strategic design thinking and measurable marketing impact.
-            </h2>
-          </div>
-        </div>
+        </Reveal>
 
         {/* Projects Grid */}
-        <div className="space-y-24">
+        <div className="space-y-10">
           {projects.map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
           ))}

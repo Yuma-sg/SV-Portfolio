@@ -1,67 +1,74 @@
 import { Palette, Megaphone, Monitor, Layers, Wrench, Brain } from "lucide-react"
+import { Reveal } from "./reveal"
 
 const skillCategories = [
   {
-    title: "Marketing Visual Design",
+    title: "Diseño Visual de Marketing",
     icon: Megaphone,
     skills: [
-      "Campaign asset creation",
-      "Promotional graphics",
-      "Ad design (digital & print)",
-      "Event marketing materials",
-      "Sales enablement collateral",
+      "Creación de piezas para campañas",
+      "Gráficos promocionales",
+      "Diseño de anuncios (digital e impreso)",
+      "Materiales de marketing para eventos",
+      "Piezas de apoyo a ventas",
     ],
   },
   {
-    title: "Brand Systems & Communication",
+    title: "Sistemas de Marca y Comunicación",
     icon: Palette,
     skills: [
-      "Brand identity development",
-      "Visual guidelines creation",
-      "Typography systems",
-      "Color strategy",
-      "Brand consistency management",
+      "Desarrollo de identidad de marca",
+      "Creación de lineamientos visuales",
+      "Sistemas tipográficos",
+      "Estrategia de color",
+      "Gestión de consistencia de marca",
     ],
   },
   {
-    title: "Digital Asset Creation",
+    title: "Creación de Piezas Digitales",
     icon: Monitor,
     skills: [
-      "Web banners & headers",
-      "Email templates",
-      "Social media graphics",
-      "Presentation design",
-      "Infographics & data viz",
+      "Banners y headers web",
+      "Plantillas de email",
+      "Gráficos para redes sociales",
+      "Diseño de presentaciones",
+      "Infografías y visualización de datos",
     ],
   },
   {
-    title: "UX/UI Support",
+    title: "Apoyo en UX/UI",
     icon: Layers,
     skills: [
-      "Component libraries",
-      "Icon systems",
-      "Interface graphics",
-      "Prototyping support",
-      "Design system contribution",
+      "Librerías de componentes",
+      "Sistemas de iconos",
+      "Gráficos de interfaz",
+      "Apoyo en prototipado",
+      "Contribución a sistemas de diseño",
     ],
   },
   {
-    title: "Tools & Technologies",
+    title: "Herramientas y Tecnologías",
     icon: Wrench,
     skills: [
       "Adobe Creative Suite (Illustrator, Photoshop, InDesign)",
       "Figma",
-      "After Effects (motion basics)",
+      "After Effects (motion básico)",
       "Sketch",
       "Canva, Notion",
-      "Front End (HTML, CSS, React, Next",
+      "Front End (HTML, CSS, React, Next)",
     ],
   },
   {
-    title: "AI",
+    title: "Inteligencia Artificial",
     icon: Brain,
-    skills: ["Cursor", "VO-Vercel", "Black Box", "Chat GPT 4, 5", "Linear", "Notion", "ClickUp", "Motion"],
+    skills: ["Cursor", "V0 - Vercel", "Black Box", "ChatGPT 4, 5", "Linear", "Notion", "ClickUp", "Motion"],
   },
+]
+
+const accents = [
+  { border: "hover:border-violet/60", text: "text-violet", bg: "group-hover:bg-violet" },
+  { border: "hover:border-magenta/60", text: "text-magenta", bg: "group-hover:bg-magenta" },
+  { border: "hover:border-lime/60", text: "text-lime", bg: "group-hover:bg-lime" },
 ]
 
 export function Skills() {
@@ -69,36 +76,46 @@ export function Skills() {
     <section id="skills" className="py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         {/* Section Header */}
-        <div className="grid lg:grid-cols-3 gap-8 lg:gap-16 mb-16">
-          <div>
-            <span className="text-sm uppercase tracking-widest text-primary font-medium">Skills & Tools</span>
+        <Reveal>
+          <div className="grid lg:grid-cols-3 gap-8 lg:gap-16 mb-16">
+            <div>
+              <span className="text-sm uppercase tracking-widest text-lime font-medium">Habilidades y Herramientas</span>
+            </div>
+            <div className="lg:col-span-2">
+              <h2 className="font-display uppercase text-4xl md:text-6xl text-foreground leading-[0.95] text-balance">
+                Un set de herramientas versátil para piezas de alto impacto
+              </h2>
+            </div>
           </div>
-          <div className="lg:col-span-2">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight text-balance">
-              A versatile toolkit for delivering high-impact marketing visuals.
-            </h2>
-          </div>
-        </div>
+        </Reveal>
 
         {/* Skills Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {skillCategories.map((category) => (
-            <div
-              key={category.title}
-              className="p-6 rounded-lg bg-card border border-border hover:border-primary/50 transition-colors"
-            >
-              <category.icon className="w-8 h-8 text-primary mb-4" />
-              <h3 className="text-xl font-semibold text-foreground mb-4">{category.title}</h3>
-              <ul className="space-y-2">
-                {category.skills.map((skill) => (
-                  <li key={skill} className="text-muted-foreground text-sm flex items-start gap-2">
-                    <span className="w-1 h-1 rounded-full bg-primary mt-2 shrink-0" />
-                    {skill}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {skillCategories.map((category, i) => {
+            const accent = accents[i % accents.length]
+            return (
+              <Reveal key={category.title} delay={(i % 3) * 80}>
+                <div
+                  className={`group h-full p-6 rounded-2xl bg-card border border-border transition-all duration-300 hover:-translate-y-1 ${accent.border}`}
+                >
+                  <div
+                    className={`inline-flex items-center justify-center w-12 h-12 rounded-full bg-secondary mb-4 transition-colors duration-300 ${accent.bg}`}
+                  >
+                    <category.icon className={`w-6 h-6 ${accent.text} transition-colors duration-300 group-hover:text-background`} />
+                  </div>
+                  <h3 className="text-xl font-semibold text-foreground mb-4">{category.title}</h3>
+                  <ul className="space-y-2">
+                    {category.skills.map((skill) => (
+                      <li key={skill} className="text-muted-foreground text-sm flex items-start gap-2">
+                        <span className={`w-1 h-1 rounded-full mt-2 shrink-0 ${accent.text.replace("text-", "bg-")}`} />
+                        {skill}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            )
+          })}
         </div>
       </div>
     </section>
