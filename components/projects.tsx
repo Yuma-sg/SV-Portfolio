@@ -23,9 +23,9 @@ const projects = [
     id: 2,
     title: "Ceramic Pro — Liverys para Vehículos de Alta Gama",
     type: "Diseño Vehicular / Wrap",
-    image: "/placeholder.jpg",
+    image: "/ceramicpro-porsche-cayenne.png",
     overview:
-      "Ceramic Pro requería propuestas de diseño de wrap/livery para vehículos de alta gama de clientes particulares, incluyendo modelos como Porsche 911, Porsche Cayenne, Ford Bronco, Ford Mustang y BMW, cada uno con necesidades de diseño y ajuste a medida distintos.",
+      "Ceramic Pro requería propuestas de diseño de wrap/livery para vehículos de alta gama de clientes particulares, incluyendo modelos como Porsche 911, Porsche Cayenne, Ford Bronco, Ford Mustang y BMW, cada uno con necesidades de diseño y ajuste a medida distintos. Un ejemplo es el livery 'John Player Special' diseñado para un Porsche Cayenne del Súpercars Tour México, con numeración de competencia y patrocinadores.",
     channelsNote: "Diseños desarrollados en render 3D para propuesta y en vector a escala real para corte en plotter.",
     objective:
       "Diseñar propuestas de livery atractivas y a la medida de cada vehículo, y traducirlas en arte vectorial de precisión listo para corte, garantizando un ajuste perfecto sobre la carrocería real.",
