@@ -4,6 +4,40 @@ import { Reveal } from "./reveal"
 const projects = [
   {
     id: 1,
+    title: "Laboratorios Marvet — Empaque para Línea Veterinaria",
+    type: "Diseño de Empaque / Identidad de Producto",
+    image: "/marvet-canchito-mio.png",
+    overview:
+      "Laboratorios Marvet, farmacéutica veterinaria, necesitaba renovar el empaque de varias de sus líneas de producto, dirigidas a distintos segmentos — porcinos, caballos de carreras, ganado lechero, pequeñas especies (perros y gatos), entre otros — cada uno con necesidades de comunicación visual propias, manteniendo cohesión de marca en todo el catálogo. También incluyó el diseño de Canchito Mio, su línea de snacks de consumo para mascotas.",
+    channelsNote: "Empaques diseñados para frascos individuales y cajas contenedoras de múltiples frascos, además de material de comunicación al consumidor final para Canchito Mio.",
+    objective:
+      "Diseñar un sistema de empaque escalable que diferenciara claramente cada línea/segmento veterinario, facilitando la identificación rápida en punto de venta, sin perder consistencia de marca entre productos.",
+    role: "Diseñador gráfico responsable del diseño de empaque de extremo a extremo: desarrollo conceptual, sistema de color e iconografía por segmento, elaboración de suajes a medida y producción de arte final para impresión de frascos y cajas.",
+    solution:
+      "Desarrollé un sistema de empaque modular con codificación visual por producto — color, iconografía y jerarquía tipográfica específicos para cada línea (por ejemplo Fiprenil, Febendazol Oral y Meloxican Oral dentro de la línea de pequeñas especies) — aplicado de forma consistente sobre un mismo suaje de caja estándar de 50 ml, además del diseño de empaque y comunicación para Canchito Mio, su línea de snacks liofilizados para mascotas.",
+    result:
+      "El nuevo sistema permitió lanzar y diferenciar varias líneas de producto de forma simultánea, mejorando la identificación en anaquel, agilizando la producción de arte final por el uso de un suaje estandarizado, y manteniendo consistencia de marca en todo el catálogo veterinario y de consumo.",
+    tags: ["Diseño de Empaque", "Farmacéutica Veterinaria", "Sistema Multi-línea", "Suajes / Arte Final"],
+  },
+  {
+    id: 2,
+    title: "Ceramic Pro — Liverys para Vehículos de Alta Gama",
+    type: "Diseño Vehicular / Wrap",
+    image: "/placeholder.jpg",
+    overview:
+      "Ceramic Pro requería propuestas de diseño de wrap/livery para vehículos de alta gama de clientes particulares, incluyendo modelos como Porsche 911, Porsche Cayenne, Ford Bronco, Ford Mustang y BMW, cada uno con necesidades de diseño y ajuste a medida distintos.",
+    channelsNote: "Diseños desarrollados en render 3D para propuesta y en vector a escala real para corte en plotter.",
+    objective:
+      "Diseñar propuestas de livery atractivas y a la medida de cada vehículo, y traducirlas en arte vectorial de precisión listo para corte, garantizando un ajuste perfecto sobre la carrocería real.",
+    role: "Diseñador responsable del proceso completo: propuesta visual en render 3D, toma de medidas del vehículo tras aprobación del cliente, y diseño final en Illustrator a escala real para corte en plotter.",
+    solution:
+      "Para cada vehículo desarrollé primero una propuesta de diseño en render como presentación para el cliente. Una vez autorizado el diseño, tomé las medidas exactas de la carrocería y construí el arte final en Illustrator a escala 1:1, respetando líneas, curvas y paneles específicos de cada modelo, para garantizar un corte e instalación precisos en plotter.",
+    result:
+      "Los diseños se instalaron exitosamente en múltiples vehículos de alta gama (Porsche, Ford, BMW, entre otros), logrando un ajuste preciso a la carrocería y una respuesta muy positiva de los clientes por el nivel de personalización y acabado.",
+    tags: ["Wrap Vehicular", "Diseño a Medida", "Render 3D", "Illustrator / Plotter"],
+  },
+  {
+    id: 3,
     title: "Quamum — Campaña de Lanzamiento de Producto",
     type: "Campaña de Marketing Integral",
     image: "/quamum-product-launch-campaign.jpg",
@@ -20,7 +54,7 @@ const projects = [
     tags: ["Campaña de Marca", "Multiplataforma", "B2B Tech", "Sistema de Diseño"],
   },
   {
-    id: 2,
+    id: 4,
     title: "Industrias Goncal — Rediseño de Sitio Web Corporativo",
     type: "Sitio Web / Rediseño UX-UI",
     image: "/industrias-goncal-website.jpg",
@@ -37,7 +71,7 @@ const projects = [
     tags: ["Rediseño Web", "UX/UI", "Sitio Corporativo", "Diseño Responsivo"],
   },
   {
-    id: 3,
+    id: 5,
     title: "VVM Foodservice — Sitio Web",
     type: "Sitio Web / Generación de Leads",
     image: "/vvm-foodservice-ecommerce.jpg",
@@ -54,7 +88,7 @@ const projects = [
     tags: ["Generación de Leads", "Sitio de Servicios", "UX/UI", "Diseño Responsivo"],
   },
   {
-    id: 4,
+    id: 6,
     title: "Full Office — Piezas para Redes Sociales",
     type: "Marketing en Redes Sociales",
     image: "/fulloffice-social-media-assets.jpg",
@@ -71,7 +105,7 @@ const projects = [
     tags: ["Redes Sociales", "Piezas de Marketing", "Multi-marca", "Consistencia Visual"],
   },
   {
-    id: 5,
+    id: 7,
     title: "Full Office — Diseño de Email Marketing",
     type: "Email Marketing",
     image: "/fulloffice-email-marketing.jpg",
