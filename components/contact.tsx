@@ -38,7 +38,7 @@ export function Contact() {
             <h2 className="font-display uppercase text-4xl md:text-6xl text-primary-foreground leading-[0.95] text-balance">
               Ya conoces mi historia,
               <br />
-              diseñemos la tuya
+              diseñemos la nuestra
             </h2>
             <a
               href="#contact-form"
