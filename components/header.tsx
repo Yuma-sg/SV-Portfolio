@@ -7,17 +7,16 @@ import { Menu, X } from "lucide-react"
 const WHATSAPP_LINK = "https://wa.me/524491864565"
 
 const navItems = [
-  { label: "Sobre mí", href: "#about" },
-  { label: "Proyectos", href: "#projects" },
-  { label: "Habilidades", href: "#skills" },
-  { label: "Contacto", href: "#contact" },
-  { label: "WhatsApp", href: WHATSAPP_LINK, external: true },
-]
-
-const colorClasses = [
-  "text-violet hover:text-lime",
-  "text-magenta hover:text-violet",
-  "text-lime hover:text-magenta",
+  { label: "Sobre mí", href: "#about", colorClass: "text-foreground hover:text-violet" },
+  { label: "Proyectos", href: "#projects", colorClass: "text-foreground hover:text-magenta" },
+  { label: "Habilidades", href: "#skills", colorClass: "text-foreground hover:text-lime" },
+  { label: "Contacto", href: "#contact", colorClass: "text-foreground hover:text-violet" },
+  {
+    label: "WhatsApp",
+    href: WHATSAPP_LINK,
+    external: true,
+    colorClass: "text-lime hover:text-foreground",
+  },
 ]
 
 export function Header() {
@@ -44,8 +43,8 @@ export function Header() {
         <nav className="relative flex items-center justify-center h-16 lg:h-20">
           {/* Desktop Nav */}
           <ul className="hidden md:flex items-center gap-8">
-            {navItems.map((item, i) => {
-              const colorClass = colorClasses[i % colorClasses.length]
+            {navItems.map((item) => {
+              const colorClass = item.colorClass
               return (
                 <li key={item.href}>
                   {item.external ? (
@@ -84,8 +83,8 @@ export function Header() {
         {isMobileMenuOpen && (
           <div className="md:hidden py-4 border-t border-border">
             <ul className="flex flex-col items-center gap-4">
-              {navItems.map((item, i) => {
-                const colorClass = colorClasses[i % colorClasses.length]
+              {navItems.map((item) => {
+                const colorClass = item.colorClass
                 return (
                   <li key={item.href}>
                     {item.external ? (
