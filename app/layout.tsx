@@ -8,7 +8,7 @@ const _inter = Inter({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Santiago Villaseñor | Senior Graphic Designer",
+  title: "Diseñador UI & E-commerce Senior | Figma, Shopify y CRO",
   description:
     "Portfolio of Santiago Villaseñor - Campaign-driven and brand-aligned design specialist creating impactful marketing visuals for technology companies.",
     generator: 'v0.app'

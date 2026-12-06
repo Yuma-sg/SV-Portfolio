@@ -12,9 +12,9 @@ export function Hero() {
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-foreground tracking-tight text-balance">
                 Santiago Villaseñor
               </h1>
-              <p className="text-xl md:text-2xl text-primary font-medium">Senior Graphic Designer focused on marketing and product communication</p>
+              <p className="text-xl md:text-2xl text-primary font-medium">Diseñador UI &amp; E-commerce Senior | Figma, Shopify y CRO</p>
               <p className="text-muted-foreground text-lg leading-relaxed max-w-md">
-                I design and execute visual assets that help marketing teams communicate complex technology clearly — across web, email, social, and campaigns.
+                Soy diseñador visual senior y de e-commerce. Diseño interfaces en Figma, tiendas Shopify y piezas de marketing que venden: landing pages, email y campañas con foco en conversión (CRO).
               </p>
             </div>
 

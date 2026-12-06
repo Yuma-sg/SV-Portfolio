@@ -38,7 +38,7 @@ export function Contact() {
           </div>
           <div className="lg:col-span-2">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight text-balance">
-              Let&apos;s discuss your next project or just say hello.
+              Hablemos
             </h2>
             <p className="text-muted-foreground mt-4 text-lg">
               I&apos;m always interested in hearing about new opportunities, creative projects, or ways to collaborate
@@ -60,6 +60,17 @@ export function Contact() {
                 >
                   sanvilladuron@gmail.com
                 </a>
+              </div>
+            </div>
+            <div className="flex items-start gap-4">
+              <div className="space-y-2">
+                <p className="font-medium text-foreground">Enlaces y contacto</p>
+                <div className="flex flex-col items-start gap-2">
+                  <a href="https://www.behance.net/gallery/258060653/Portfolio-2026" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">Portafolio Behance</a>
+                  <a href="https://www.linkedin.com/in/santiago-villaseñor-0350151a0" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">LinkedIn</a>
+                  <a href="mailto:sanvilladuron@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">sanvilladuron@gmail.com</a>
+                  <a href="tel:+524491864565" className="text-muted-foreground hover:text-primary transition-colors">449 186 4565</a>
+                </div>
               </div>
             </div>
             <div className="flex items-start gap-4">

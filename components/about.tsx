@@ -16,7 +16,7 @@ export function About() {
 
             <div className="space-y-6 text-muted-foreground text-lg leading-relaxed">
               <p>
-                With over 4+ years of experience in graphic design and digital marketing, I specialize in creating high-impact visual communication that supports brand positioning, product launches, and performance-driven campaigns. I’ve worked across web, social media, email marketing, and large-scale brand systems, translating complex business goals into clear, effective visual solutions.
+                Con 8 años de experiencia en diseño gráfico, UI y e-commerce, I specialize in creating high-impact visual communication that supports brand positioning, product launches, and performance-driven campaigns. I’ve worked across web, social media, email marketing, and large-scale brand systems, translating complex business goals into clear, effective visual solutions.
               </p>
               <p>
                 I collaborate closely with marketing managers, product teams, and stakeholders, ensuring every design decision aligns with strategy, timelines, and measurable outcomes. My role often goes beyond execution / contributing to creative direction, consistency across channels, and scalable design systems.
@@ -32,16 +32,16 @@ export function About() {
             {/* Experience Highlights */}
             <div className="grid sm:grid-cols-3 gap-8 pt-8 border-t border-border">
               <div>
-                <p className="text-4xl font-bold text-primary">4+</p>
-                <p className="text-muted-foreground mt-1">Years of Experience</p>
+                <p className="text-4xl font-bold text-primary">8+</p>
+                <p className="text-muted-foreground mt-1">Años de experiencia</p>
               </div>
               <div>
                 <p className="text-4xl font-bold text-primary">20+</p>
-                <p className="text-muted-foreground mt-1">Projects Delivered</p>
+                <p className="text-muted-foreground mt-1">Proyectos entregados</p>
               </div>
               <div>
                 <p className="text-4xl font-bold text-primary">10+</p>
-                <p className="text-muted-foreground mt-1">Brands Supported</p>
+                <p className="text-muted-foreground mt-1">Marcas apoyadas</p>
               </div>
             </div>
           </div>

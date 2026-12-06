@@ -3,7 +3,7 @@ import { ProjectCard } from "./project-card"
 const projects = [
   {
     id: 1,
-    title: "Quamum Product Launch Campaign",
+    title: "Quantum Connectivity — Campaña de Lanzamiento de Producto",
     type: "Full Marketing Campaign",
     image: "/quamum-product-launch-campaign.jpg",
     overview:
@@ -62,7 +62,7 @@ const projects = [
     type: "Social Media Marketing",
     image: "/fulloffice-social-media-assets.jpg",
     overview:
-      "Full Office required consistent and engaging social media visuals to support marketing campaigns, promotions, and brand communication across multiple digital platforms.",
+      "Full Office required consistent and engaging social media visuals to support marketing campaigns, promotions, and brand communication across multiple digital platforms. Realizó hasta 15 landing pages por marca al mes para Dell, Lenovo y Alienware, unas 5 banners por landing, y campañas de Black Friday y Hot Sale.",
     channelsNote:
       "Visual assets designed for organic and paid social media channels.",
     objective:
@@ -81,7 +81,7 @@ const projects = [
     type: "Email Marketing",
     image: "/fulloffice-email-marketing.jpg",
     overview:
-      "Full Office required clear and visually engaging email designs to support promotional campaigns, product announcements, and customer communication.",
+      "Full Office required clear and visually engaging email designs to support promotional campaigns, product announcements, and customer communication. Migró la plataforma de email de Mailchimp a Klaviyo.",
     channelsNote:
       "Email designs optimized for desktop and mobile viewing.",
     objective:
@@ -93,6 +93,14 @@ const projects = [
     result:
       "The email designs provided a consistent and scalable visual framework that supported ongoing marketing communication and campaign execution.",
     tags: ["Email Marketing", "Responsive Design", "Marketing Campaigns", "Visual Hierarchy"],
+  },
+  {
+    id: 6,
+    title: "Toys Design Studio — Bitácora de control por vehículo",
+    type: "Diseño Visual / Control de producción",
+    overview:
+      "Diseñé una bitácora de control por vehículo para medir y servir la cantidad exacta de insumos por servicio; medido con el jefe, el gasto bajó 60% y el restock pasó de mensual a cada 2-3 meses.",
+    tags: [],
   },
 ]
 
@@ -116,6 +124,24 @@ export function Projects() {
         <div className="space-y-24">
           {projects.map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
+          ))}
+        </div>
+      </div>
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 mt-24">
+        <div className="grid lg:grid-cols-3 gap-8 lg:gap-16 mb-12">
+          <div>
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight text-balance">Proyectos de código</h2>
+          </div>
+        </div>
+        <div className="grid md:grid-cols-3 gap-8">
+          {[
+            "Detallando Ags — Sitio interactivo de detailing a domicilio (React + Vite, en desarrollo)",
+            "Carflow — Citas y cotizador automático de wraps (Next.js + TypeScript + Prisma + PostgreSQL)",
+            "Valet parking — Check-in con ticket y QR para restaurantes (React + Firebase)",
+          ].map((project) => (
+            <article key={project} className="rounded-lg border border-border bg-background p-6">
+              <h3 className="text-lg font-semibold text-foreground leading-relaxed">{project}</h3>
+            </article>
           ))}
         </div>
       </div>
