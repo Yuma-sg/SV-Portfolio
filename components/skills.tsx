@@ -55,7 +55,7 @@ const skillCategories = [
       "After Effects (motion básico)",
       "Sketch",
       "Canva, Notion",
-      "Front End (HTML, CSS, React, Next)",
+      "Front End (HTML, CSS, React, Next)",      "Shopify",      "Klaviyo",      "CRO",
     ],
   },
   {
