@@ -24,9 +24,7 @@ export function Hero() {
               <span className="text-violet">Villaseñor</span>
             </h1>
             <p className="text-xl md:text-2xl text-foreground/90 font-medium max-w-2xl text-balance">
-              Diseñador gráfico senior enfocado en{" "}
-              <span className="text-magenta">marketing</span> y{" "}
-              <span className="text-lime">comunicación de producto</span>
+              Soy diseñador UI y e-commerce senior. Diseño en Figma, construyo landings y tiendas en Shopify y optimizo conversión (CRO) para marcas de tecnología y e-commerce.
             </p>
             <p className="text-muted-foreground text-lg leading-relaxed max-w-xl">
               Diseño y ejecuto piezas visuales que ayudan a equipos de marketing a comunicar tecnología compleja de
