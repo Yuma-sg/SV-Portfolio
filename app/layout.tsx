@@ -9,10 +9,10 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 const _anton = Anton({ subsets: ["latin"], weight: "400", variable: "--font-display" })
 
 export const metadata: Metadata = {
-  title: "Santiago Villaseñor | Diseñador Gráfico Senior",
+  title: "Santiago Villaseñor | Diseñador UI & E-commerce Senior",
   description:
     "Portafolio de Santiago Villaseñor — diseñador gráfico especializado en marketing, branding y comunicación de producto para empresas de tecnología.",
-    generator: 'v0.app'
+  generator: 'v0.app'
 }
 
 export default function RootLayout({
