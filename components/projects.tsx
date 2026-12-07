@@ -38,9 +38,9 @@ const projects = [
   },
   {
     id: 3,
-    title: "Quamum — Campaña de Lanzamiento de Producto",
+    title: "Quantum — Campaña de Lanzamiento de Producto",
     type: "Campaña de Marketing Integral",
-    image: "/quamum-product-launch-campaign.jpg",
+    image: "/Quantum-product-launch-campaign.jpg",
     overview:
       "Quantum Connectivity, una empresa de tecnología B2B, necesitaba una campaña visual cohesiva para respaldar el lanzamiento de nuevas soluciones de conectividad. El reto era traducir conceptos tecnológicos complejos en piezas visuales claras, atractivas y consistentes con la marca para múltiples canales de marketing.",
     channelsNote: "Piezas diseñadas para web, email, redes sociales y entornos de eventos.",
@@ -89,11 +89,11 @@ const projects = [
   },
   {
     id: 6,
-    title: "Full Office — Piezas para Redes Sociales",
+    title: "Full Office — Landings e-commerce para Dell, Lenovo y Alienware",
     type: "Marketing en Redes Sociales",
     image: "/fulloffice-social-media-assets.jpg",
     overview:
-      "Full Office necesitaba piezas de redes sociales consistentes y atractivas para apoyar campañas de marketing, promociones y comunicación de marca en múltiples plataformas digitales.",
+      "Hasta 15 landings por marca al mes para Dell, Lenovo y Alienware, con ~5 banners por landing, edición de imágenes de producto y campañas de Black Friday y Hot Sale, incluyendo 'Fulio Fest'. Trabajo en Shopify: navegación, checkout e integración de apps.",
     channelsNote: "Piezas visuales diseñadas para canales de redes sociales orgánicos y de pago.",
     objective:
       "Diseñar piezas adaptables para redes sociales que reforzaran la identidad de marca, apoyaran los mensajes promocionales y mantuvieran consistencia visual entre distintas marcas y campañas.",
@@ -110,7 +110,7 @@ const projects = [
     type: "Email Marketing",
     image: "/fulloffice-email-marketing.jpg",
     overview:
-      "Full Office necesitaba diseños de email claros y visualmente atractivos para apoyar campañas promocionales, anuncios de producto y comunicación con clientes.",
+      "Full Office necesitaba diseños de email claros y visualmente atractivos para apoyar campañas promocionales, anuncios de producto y comunicación con clientes. Incluyó la migración de Mailchimp a Klaviyo.",
     channelsNote: "Diseños de email optimizados para visualización en escritorio y móvil.",
     objective:
       "Crear layouts de email que mejoraran la legibilidad del contenido, reforzaran la identidad de marca y fomentaran la interacción del usuario mediante llamados a la acción claros.",
@@ -146,8 +146,6 @@ export function Projects() {
           {projects.map((project, index) => (
             <ProjectCard key={project.id} project={project} index={index} />
           ))}
-        </div>
-      </div>
-    </section>
+        </div>          {/* Proyectos de código */}         <div className="mt-20">           <Reveal>             <h3 className="font-display uppercase text-3xl md:text-4xl text-foreground leading-[0.95]">Proyectos de código</h3>           </Reveal>           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">             <Reveal>               <div className="group h-full p-6 rounded-2xl bg-card border border-border transition-all duration-300 hover:border-lime/60 flex flex-col">                 <h4 className="text-xl font-semibold text-foreground mb-3">Detallando Ags — Sitio interactivo de detailing (React + Vite)</h4>                 <p className="text-muted-foreground text-sm leading-relaxed mb-4 flex-1">Mi proyecto insignia en código: sitio para mi negocio de detailing móvil en Aguascalientes, con efecto de limpiar el coche con el mouse y comparador de antes/después.</p>                 <a href="https://github.com/Yuma-sg/detallando-ags" target="_blank" rel="noopener noreferrer" className="text-lime text-sm font-medium hover:underline">Ver repositorio</a>               </div>             </Reveal>             <Reveal>               <div className="group h-full p-6 rounded-2xl bg-card border border-border transition-all duration-300 hover:border-magenta/60 flex flex-col">                 <h4 className="text-xl font-semibold text-foreground mb-3">CarFlow — Citas y cotizador automático para talleres de wrap (Next.js + TypeScript + Prisma + PostgreSQL)</h4>                 <p className="text-muted-foreground text-sm leading-relaxed mb-4 flex-1">Control de citas y cotizador automático de wraps, con dashboard, KPIs y tarifario editable.</p>                 <a href="https://github.com/Yuma-sg/citastallerwrap" target="_blank" rel="noopener noreferrer" className="text-magenta text-sm font-medium hover:underline">Ver repositorio</a>               </div>             </Reveal>             <Reveal>               <div className="group h-full p-6 rounded-2xl bg-card border border-border transition-all duration-300 hover:border-violet/60 flex flex-col">                 <h4 className="text-xl font-semibold text-foreground mb-3">Valet parking VVM — Check-in con QR (React + Firebase)</h4>                 <p className="text-muted-foreground text-sm leading-relaxed mb-4 flex-1">App en vivo para los restaurantes El Almacén y Umikumo: registra el coche, genera ticket y QR, y el cliente avisa desde su mesa cuando terminó para que el valet tenga el coche listo.</p>                 <a href="https://valet-el-almacen.vercel.app" target="_blank" rel="noopener noreferrer" className="text-violet text-sm font-medium hover:underline">Ver en vivo</a>               </div>             </Reveal>           </div>         </div>       </div>     </section>
   )
 }
