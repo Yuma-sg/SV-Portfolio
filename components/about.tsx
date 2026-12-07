@@ -5,7 +5,7 @@ const blocks = [
     label: "Quién soy",
     color: "text-violet",
     title: "Diseño sistemas visuales y piezas de marketing que no solo se ven bien — funcionan.",
-    body: "Con más de 4 años de experiencia en diseño gráfico y marketing digital, me especializo en crear comunicación visual de alto impacto que respalda el posicionamiento de marca, el lanzamiento de productos y campañas orientadas a resultados. He trabajado en web, redes sociales, email marketing y sistemas de marca a gran escala, traduciendo objetivos de negocio complejos en soluciones visuales claras y efectivas.",
+    body: "Soy diseñador visual y UI con más de 8 años de experiencia en diseño gráfico, e-commerce y marketing digital. Diseño en Figma, construyo landings y tiendas en Shopify y optimizo conversión (CRO), traduciendo objetivos de negocio en piezas visuales claras y efectivas. En Full Office diseñé hasta 15 landings por marca al mes para Dell, Lenovo y Alienware, con ~5 banners por landing, edición de imágenes de producto y campañas de Black Friday y Hot Sale. También trabajé la navegación y el checkout en Shopify y la migración de Mailchimp a Klaviyo. En Toys diseñé una bitácora de control por vehículo para medir y servir la cantidad exacta de insumos por servicio; medido con el jefe, el gasto bajó 60% y el restock pasó de mensual a cada 2-3 meses. También programo como apoyo al diseño (nivel Jr): React, Next.js y Firebase.",
   },
   {
     label: "Enfoque",
@@ -22,7 +22,7 @@ const blocks = [
 ]
 
 const stats = [
-  { value: "4+", label: "Años de experiencia" },
+  { value: "8+", label: "Años de experiencia" },
   { value: "20+", label: "Proyectos entregados" },
   { value: "10+", label: "Marcas apoyadas" },
 ]
